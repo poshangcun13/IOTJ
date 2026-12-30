@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets used in your analysis."
+type: software
+title: "OneByte: The One-Byte Cost of Prefix Truncation for Late-Joining Sensor Gateways"
+authors:
+  - family-names: Fang
+    given-names: Menghao
+  - family-names: Wang
+    given-names: Yuanyuan
+  - family-names: Zhang
+    given-names: Shuqin
+  - family-names: Chen
+    given-names: Junyao
+  - family-names: Lin
+    given-names: Zhaojie
+  - family-names: Yan
+    given-names: Xiangyu
+  - family-names: Fan
+    given-names: Haojun
+  - family-names: Lulu
+keywords:
+  - sensor networks
+  - erasure recovery
+  - differential coding
+  - EEG
+  - Internet of Things

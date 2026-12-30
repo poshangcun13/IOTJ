@@ -1,0 +1,4 @@
+# Reproduction environment for numerical checks and plots
+numpy==2.2.6
+matplotlib==3.10.9
+fonttools>=4.38,<5

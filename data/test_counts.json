@@ -1,0 +1,10 @@
+{
+  "outcomes": {
+    "reserve_ok": 50096,
+    "shared_ok": 49216,
+    "reserve_refusal": 1792,
+    "shared_refusal": 2672
+  },
+  "cases": 103776,
+  "maps": 7200
+}
